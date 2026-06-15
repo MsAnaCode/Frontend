@@ -43,11 +43,20 @@
       "id": "xK0Zo8L0c0I"
     },
     {
-      "dataRequerimento": "2026-06-09",
+      "dataRequerimento": "2026-06-15",
       "tipo": "Trancamento de Matrícula",
-      "descricao": "Não preciso fazer a matéria de Javascript.",
+      "descricao": "FSDGNFJDHHFSDX",
       "situacao": "Em análise",
-      "id": "GNAZycIbRas"
+      "id": "7FOB-_IVxxY"
     }
-  ]
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Ana Clara",
+      "email": "aninha@admin123.com",
+      "senha": "22222222"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
